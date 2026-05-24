@@ -1,0 +1,1 @@
+Open in Flutter, run flutter pub get, then flutter build apk
